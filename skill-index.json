@@ -1,0 +1,22 @@
+{
+  "name": "no-unnecessary-code-change",
+  "display_name": "No Unnecessary Code Change",
+  "description": "Decide whether a coding-agent task should change code, update only tests/docs, ask for more information, or abstain with evidence.",
+  "type": "codex-skill",
+  "entrypoint": "SKILL.md",
+  "metadata": "agents/openai.yaml",
+  "tags": [
+    "codex-skill",
+    "agent-skill",
+    "coding-agent",
+    "software-engineering",
+    "agent-evaluation",
+    "no-change",
+    "action-bias"
+  ],
+  "license": "MIT",
+  "evaluation": {
+    "summary": "Live fixture round 2: skill-gated prompt reached 100.0% pass rate and 0.0% unnecessary-edit rate, compared with 71.4% pass rate and 100.0% unnecessary-edit rate for the action-biased baseline.",
+    "report": "evals/live-round2-report.md"
+  }
+}

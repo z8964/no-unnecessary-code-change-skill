@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Unnecessary Code Change"
+  short_description: "Decide when an agent should avoid code edits."
+  default_prompt: "Use $no-unnecessary-code-change to decide whether this issue needs a code change before patching."
